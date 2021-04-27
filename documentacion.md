@@ -353,4 +353,3 @@ MC010610.txt
 
 11	Estructura de la notificación informando sobre los titulares bloqueados por falta de regularización	[Pendiente]
 12	Estructura de la notificación que confirma la regularización de un titular	[Pendiente]
-
